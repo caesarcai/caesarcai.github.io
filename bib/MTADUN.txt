@@ -1,5 +1,5 @@
 @article{han2026MTADUN,
-  title={MTADUN: Multi-Stage Transmission Augmented Deep Unfolding Network for Task-Adaptable Image Restoration},
+  title={{MTADUN}: Multi-Stage Transmission Augmented Deep Unfolding Network for Task-Adaptable Image Restoration},
   author={Han, Kai and Wang, Jin and Cai, HanQin and Shi, Yunhui and Ling, Nam and Huang, Qingming and Yin, Baocai},
   journal={IEEE Transactions on Image Processing},
   volume={35},
